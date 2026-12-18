@@ -1,6 +1,6 @@
 services:
   cron:
-    image: bybatkhuu/cron:1.0.1-261121
+    image: bybatkhuu/cron:2.0.1-261122
     build:
       context: .
     restart: always
